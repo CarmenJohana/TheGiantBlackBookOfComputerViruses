@@ -30,6 +30,3 @@ Almost all experiments were conducted under the following conditions:
 The directory used for testing contains only intentionally created sample files.
 
 ---
-
-## Repository Structure
-
